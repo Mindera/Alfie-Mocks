@@ -31,12 +31,12 @@ Schema's files
 
 ## Running Mock Server
 
-We will assume that you have already cloned the project and have node/npm already available on your computer. If not please do that before going further.
+We will assume that you have already cloned the project and have Node.js 22.15 or later, with npm, already available on your computer. If not please do that before going further.
 
 1. Install dependencies
 
 ```bash
-npm install apollo-server graphql
+npm ci
 ```
 
 2. Initialize server (do the following cmd on the root of the project)
