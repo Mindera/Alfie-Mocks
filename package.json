@@ -11,8 +11,13 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "apollo-server": "^3.13.0",
-    "graphql": "^16.8.2",
-    "graphql-tools": "^9.0.1"
+    "@apollo/server": "^5.5.4",
+    "graphql": "^16.15.0"
+  },
+  "overrides": {
+    "@graphql-tools/utils": "^12.0.2"
+  },
+  "engines": {
+    "node": ">=22.15"
   }
 }
